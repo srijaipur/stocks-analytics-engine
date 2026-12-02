@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node scripts/createWorkbook.js && node index.js && node visualizer-report.js && node visualizer-analytics_v1.js && node visualizer-marketrotation.js && node visualizer-indexcharting.js && node server/serveReport.js",
+    "start": "node scripts/createWorkbook.js && node index.js && node visualizer-report.js && node visualizer-analytics_v1.js && node visualizer-marketrotation.js && node server/serveReport.js",
     "analytics": "node visualizer-analytics_v1.js",
     "report": "node visualizer-report.js",
     "analytics:serve": "node visualizer-analytics_v1.js --serve",
@@ -28,13 +28,10 @@
     "visualize-analytics:serve": "node --use-system-ca visualizer-analytics_v1.js --serve",
     "visualize:rotation": "node --use-system-ca visualizer-marketrotation.js",
     "visualize:rotation:serve": "node --use-system-ca visualizer-marketrotation.js --serve",
-    "visualize:indexcharting": "node --use-system-ca visualizer-indexcharting.js",
-    "visualize:indexcharting:serve": "node --use-system-ca visualizer-indexcharting.js --serve",
     "build:report": "node --use-system-ca visualizer-report.js",
     "build:analytics": "node --use-system-ca visualizer-analytics_v1.js",
     "build:marketrotation": "node --use-system-ca visualizer-marketrotation.js",
-    "build:indexcharting": "node --use-system-ca visualizer-indexcharting.js",
-    "build:nightly": "node scripts/createWorkbook.js && node --experimental-specifier-resolution=node index.js && npm run build:report && npm run build:analytics && npm run build:marketrotation && npm run build:indexcharting && cp data/report.html data/index.html"
+    "build:nightly": "node scripts/createWorkbook.js && node --experimental-specifier-resolution=node index.js && npm run build:report && npm run build:analytics && npm run build:marketrotation && cp data/report.html data/index.html"
   },
   "keywords": [],
   "author": "",
@@ -42,7 +39,7 @@
   "type": "module",
   "dependencies": {
     "@stonksjs/finviz": "^3.0.1",
-    "axios": "^1.18.1",
+    "axios": "^1.15.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dayjs": "^1.11.20",

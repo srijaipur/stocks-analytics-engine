@@ -128,12 +128,7 @@ function buildHtml(rows) {
   Indices & Sectoral Market Rotation →
 </a>
 </div>
-<div>
-  <a class="analytics-link" href="indexcharting-loader.html">
-  Index Charting →
-</a>
-</div>
-  <div><button id="logoutBtn" class="logout-btn">Logout</button></div>
+  <button id="logoutBtn" class="logout-btn">Logout</button>
 </header>
 <div class="page">
   <div class="search-wrap">
