@@ -390,17 +390,17 @@ header h1 {
   font-size: 0.78rem;
   padding: 0.35rem 0.8rem;
   border-radius: 999px;
-  border: 1px solid #ffffffaa; 
+  border: 1px solid #ffffffaa;
   background: #0d1a2e;
   color: #ffffff;
   text-decoration: none;
   font-weight: 600;
   transition: all 0.25s ease;
   /* Stacked box-shadow layers create the intense fluorescent core and outer glow */
-  box-shadow: 
-    0 0 4px #ffffff, 
-    0 0 10px #ffffff, 
-    0 0 20px #64b5f6, 
+  box-shadow:
+    0 0 4px #ffffff,
+    0 0 10px #ffffff,
+    0 0 20px #64b5f6,
     0 0 30px #2196f3;
 }
 
@@ -408,10 +408,10 @@ header h1 {
   background: #13233d;
   border-color: #ffffff;
   /* Glow intensifies on hover for an authentic neon effect */
-  box-shadow: 
-    0 0 6px #ffffff, 
-    0 0 16px #ffffff, 
-    0 0 26px #64b5f6, 
+  box-shadow:
+    0 0 6px #ffffff,
+    0 0 16px #ffffff,
+    0 0 26px #64b5f6,
     0 0 40px #2196f3;
 }
 
